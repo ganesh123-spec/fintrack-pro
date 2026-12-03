@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTrack Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>FinTrack <span>Pro</span></h1>
+        <p id="greet">Welcome</p>
+      </div>
+      <button id="themeBtn" type="button">🌙 Theme</button>
+    </header>
+
+    <section class="hero">
+      <p>Total Balance</p>
+      <h2 id="balance">0</h2>
+      <div class="totals">
+        <div>⬆️ Income<strong id="income">0</strong></div>
+        <div>⬇️ Expense<strong id="expense">0</strong></div>
+      </div>
+    </section>
+
+    <section class="card row">
+      <input id="userName" type="text" placeholder="Your name">
+      <select id="currency">
+        <option>INR</option><option>USD</option><option>EUR</option>
+        <option>GBP</option><option>JPY</option>
+      </select>
+    </section>
+
+    <form id="form" class="card row">
+      <input id="title" type="text" placeholder="Description" required>
+      <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount" required>
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit" class="primary">+ Add</button>
+    </form>
+
+    <section class="card">
+      <h3>Cash Flow</h3>
+      <div class="bar-row">Income <div class="track"><div id="incomeBar" class="bar green"></div></div></div>
+      <div class="bar-row">Expense <div class="track"><div id="expenseBar" class="bar red"></div></div></div>
+    </section>
+
+    <section class="card">
+      <h3>Transactions</h3>
+      <div class="row">
+        <button type="button" data-filter="all">All</button>
+        <button type="button" data-filter="income">Income</button>
+        <button type="button" data-filter="expense">Expense</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+
+    <button id="resetBtn" type="button">Reset All Data</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
